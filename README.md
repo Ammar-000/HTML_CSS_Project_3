@@ -2,7 +2,7 @@
 
 ## 🚀 Live Demo
 You can view the live project here:  
-👉 [Live URL](https://html-css-project-3-nine.vercel.app/)
+👉 [Live Demo](https://html-css-project-3-nine.vercel.app/)
 
 ## 📖 Overview
 This project is part of my frontend development practice, built using HTML and CSS.  
